@@ -1,5 +1,1 @@
-TITLE: Git Lab
-
-STATUS: READY
-
-NOTE: Reviewed
+status: pass
